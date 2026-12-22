@@ -1,0 +1,13 @@
+DARAZ WEBSITE - IMAGE REPLACEMENT GUIDE
+
+All images that were previously loaded from external image URLs have been changed to files inside this website's images folder. Other website content and links have been left as they were.
+
+HOW TO REPLACE AN IMAGE:
+1. Open the images folder.
+2. Files named web-image-XX are downloaded copies of the previous linked images. Files named REPLACE-WITH-YOUR-IMAGE-XX.svg are placeholders where the original image could not be downloaded.
+3. To replace a downloaded image, use an image editor or convert your downloaded image to the same file type, then give it the exact same filename and overwrite it.
+4. For a placeholder SVG, open the relevant HTML page and find its filename (for example REPLACE-WITH-YOUR-IMAGE-01.svg). Change only that filename in the img src to your own image filename, such as images/my-photo.jpg. Keep the image in the images folder.
+5. Keep the original file extension accurate (.jpg, .png, .webp). Renaming .png to .jpg does not convert the image.
+6. Save the HTML file and refresh the page in your browser.
+
+The Google Form link, its embed, QR code, OneDrive link, page text, styling and navigation are retained.
